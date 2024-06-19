@@ -32,7 +32,7 @@ Look at the remotes that are registered with git to confirm we have what we expe
 
 ## Extension Submission or Update
 
-First, checkout a new branch for your submission/update.  We do not recommend working on the `6.1` branch, since it gets frequent updates and you can wind up in a conflicted state if yours is stale.  It's easier to keep your work on a separate branch so you can more easily update for future submissions.
+First, checkout a new branch for your submission/update.  We do not recommend working on the `6.1` branch, since it gets frequent updates and you can wind up in a conflicted state if yours is stale.  Note that in this document 6.1 refers to the current NetLogo API version, not the current released desktop NetLogo version.  It's easier to keep your work on a separate branch so you can more easily update for future submissions.
 
 ```
 git checkout -b my-extension-1.1.1
