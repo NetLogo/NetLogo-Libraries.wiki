@@ -1,3 +1,7 @@
+## Why Relist?
+
+If you had an extension listed in the Extension Manager for NetLogo 6, it will not be automatically listed in NetLogo 7.  Loading extensions that target old versions of the NetLogo API raises a warning to users that they might be loading code that is incompatible with the current API.  It's possible (and even likely) that NetLogo 6 extensions can work in NetLogo 7 without any changes to the code, but that is not something that can be confidently known without compiling the extension against NetLogo 7 and testing it.  We require extension authors to do that updating, compilation, and testing, and to resubmit the extension as a new pull request in this repository, before we list that extension for users to download in NetLogo 7.
+
 ## Compiling Against the Latest NetLogo
 
 First, you must obtain a recent version of the NetLogo `.jar` file to compile against.
